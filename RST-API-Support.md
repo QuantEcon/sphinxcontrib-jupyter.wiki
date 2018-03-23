@@ -2,7 +2,7 @@ This page documents elements of the ``RST API`` that are **not** currently suppo
 
 ## Directives
 
-.. image::
+**.. image::**
 
 http://docutils.sourceforge.net/docs/ref/rst/directives.html#image
 
