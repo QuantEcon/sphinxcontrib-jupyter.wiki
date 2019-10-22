@@ -38,12 +38,33 @@ The primary use case that the `jupyterpdf` builder should be able to support gen
 
 # Design Ideas
 
-Refactoring into the different builders will alleviate the current confusion around setting options and their effect. Another option set we could consider is to use a pipeline option approach for collections of options. 
+*Different Builders:* (Accepted)
 
-Related Issues:
+Refactoring into the different builders will alleviate the current confusion around setting options and their effect. Another option set we could consider is to use a pipeline option approach for collections of options. Related Issues https://github.com/QuantEcon/sphinxcontrib-jupyter/issues/199. 
 
-1. https://github.com/QuantEcon/sphinxcontrib-jupyter/issues/199
+We will minimise code duplication across the different translators through inheritance from a base class (as all require code-block handling):
+
+```
+Translator Classes
+
+`JupyterCode` 
+  -> `JupyterNotebook`, `JupyterHTML`, `JupyterPDF`
+```
+
+*Notebook Executor:*
+
+We should write notebook execution as a utility that all classes can use to manage notebook execution in a consistent way. The utility will rely on `dask[distributed]`. We can then add `cached` notebook execution based on content changes. 
+
+*Static Asset Managment:*
+
+Management of static assets needs to be researched to see how we can integrate more closely with Sphinx internal management of `ref` and `uri` objects in the document tree. We should make use of sphinx as much as possible for managing these link types catering to:
+
+1. flat stuctures
+1. nested folder structures
+1. ability to have local `static` folders for lecture series use case 
 
 # Experimental Ideas for Improvements
 
-*Execution:* Investigate `transforms` as an opportunity to develop an execution engine for each code-block. It might be useful to build `DAG` representation of the various target types (i.e. jupyter and coverage notebooks) to greatly reduce the amount of computation required across the various pipelines. If this was possible we could support `code-block` execution and then target `html`, `latex` and `jupyter` natively through their respective writers with additional code to handle interfaces to executed code-blocks. 
+*Execution:* 
+
+Investigate `transforms` as an opportunity to develop an execution engine for each code-block. It might be useful to build `DAG` representation of the various target types (i.e. jupyter and coverage notebooks) to greatly reduce the amount of computation required across the various pipelines. If this was possible we could support `code-block` execution and then target `html`, `latex` and `jupyter` natively through their respective writers with additional code to handle interfaces to executed code-blocks. 
