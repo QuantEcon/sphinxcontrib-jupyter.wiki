@@ -22,6 +22,7 @@ The primary use case that the `jupyter` builder should be able to support includ
 | jupyter_static_path | Specify static file path |
 | jupyter_language | Specify default programming language (python3) |
 | jupyter_language_synonyms | parsing blocks for python3 and ipython |
+| jupyter_solution_notebooks | Build solution notebooks that include tagged solutions for code-blocks |
 
 or 
 
@@ -38,6 +39,14 @@ jupyter = {
 1. `jupyter_static_path` won't be needed if we build a library of static assets (see discussion below) 
 1. Remove `jupyter_header_block`?
 1. Remove `jupyter_language` and infer? Perhaps combine with `jupyter_kernel = python3`
+1. `jupyter_course_solutions` is different to current implementation to drop solutions as that approach requires two runs of `sphinx` to be desired collections. 
+
+*Consider A: Lecture/Course Support*
+
+Redesign course / lecture support to be more specialised and useful and perhaps include as a separate builder `jupyterlectures`. Options such as `jupyter_drop_solutions` would not be required, if `solutions` class is found then it would generate two sets of notebooks 1. base set for lecture, and 2. a solutions set which includes solution cells.
+
+### References
+1. https://sphinxcontrib-jupyter.readthedocs.io/en/latest/config-extension-notebooks.html
 
 ## Website Construction (`jupyterhtml`)
 
@@ -58,18 +67,44 @@ jupyterhtml = {
     download_notebooks_urlpath : <html path to server assets for images>,
 }
 ```
+
 *Notes:*
 
 1. items like `jupyter_generate_html`, `jupyter_make_site`,  will not be required when it is a specialised build pathway. 
 1. `template` paths not required if we enforce a theme structure for `jupinx` projects
 
+### References
+
+1. https://sphinxcontrib-jupyter.readthedocs.io/en/latest/config-extension-html.html
+
 ## PDF Construction (`jupyterpdf`)
 
 The primary use case that the `jupyterpdf` builder should be able to support generation of PDF files (using Jupyter) as an intermediate format. This includes individual PDF files of each RST File as well as a book style PDF of the whole project. 
 
-| Option        | Description   | Assigned  | Implemented |
-| ------------- | ------------- | --------- | ----------- | 
-|       |  |  | |
+| Option        | Description   |
+| ------------- | ------------- |
+| jupyterpdf_template | Specify path to conversion template |
+| jupyterpdf_bibfile | Specify path to bibfile location |
+| jupyterpdf_author | |
+| jupyterpdf_urlpath | Specify urlpath for external links for externally hosted content |
+
+or 
+
+```python
+jupyterpdf = {
+    template : <path>,
+    bibfile : <path>,
+    urlpath : <path>,
+}
+```
+
+*Notes:*
+1. Should `jupyterpdf_author` be handled as `jupyter_author`?
+1. It is a bit strange to require usage of `theme` here as none of the theme is useful except for the `pdf` conversion template. Perhaps the `pdf` template should be divorced from the `html` theme? Or at the very least we should specify pdf template path rather than a theme. 
+
+### References
+
+1. https://sphinxcontrib-jupyter.readthedocs.io/en/latest/config-extension-pdf.html
 
 # Design Ideas
 
@@ -100,7 +135,7 @@ Management of static assets needs to be researched to see how we can integrate m
 1. nested folder structures
 1. ability to have local `static` folders for lecture series use case 
 
-*Pandoc:*
+*Pandoc:* (Consider)
 
 Investigate greater use of `pandoc` directly for conversions? Is it useful to consider converting RST to MARKDOWN via pandoc as it may make IPYNB -> HTML conversion easier?
 
