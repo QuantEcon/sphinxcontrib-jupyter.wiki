@@ -41,6 +41,12 @@ jupyter = {
 1. Remove `jupyter_language` and infer? Perhaps combine with `jupyter_kernel = python3`
 1. `jupyter_course_solutions` is different to current implementation to drop solutions as that approach requires two runs of `sphinx` to be desired collections. 
 
+Should general options be specified at this level such as `author`:
+
+| Option        | Description   |
+| ------------- | ------------- |
+| jupyter_author  | <str> |
+
 *Consider A: Lecture/Course Support*
 
 Redesign course / lecture support to be more specialised and useful and perhaps include as a separate builder `jupyterlectures`. Options such as `jupyter_drop_solutions` would not be required, if `solutions` class is found then it would generate two sets of notebooks 1. base set for lecture, and 2. a solutions set which includes solution cells.
