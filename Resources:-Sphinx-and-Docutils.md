@@ -6,6 +6,10 @@ The API's are also documented:
 
 https://www.sphinx-doc.org/en/master/extdev/index.html#apis-used-for-writing-extensions
 
+Sphinx is based on:
+
+1.http://docutils.sourceforge.net/
+1.  http://docutils.sourceforge.net/docs/
 
 ## Other Projects
 
