@@ -144,3 +144,5 @@ Investigate greater use of `pandoc` directly for conversions? Is it useful to co
 *Execution:* 
 
 Investigate `transforms` as an opportunity to develop an execution engine for each code-block. It might be useful to build `DAG` representation of the various target types (i.e. jupyter and coverage notebooks) to greatly reduce the amount of computation required across the various pipelines. If this was possible we could support `code-block` execution and then target `html`, `latex` and `jupyter` natively through their respective writers with additional code to handle interfaces to executed code-blocks. 
+
+Review collaborative opportunities with: https://jupyter-sphinx.readthedocs.io/en/latest/, https://github.com/jupyter/jupyter-sphinx
