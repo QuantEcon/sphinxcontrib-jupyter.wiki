@@ -8,8 +8,8 @@ https://www.sphinx-doc.org/en/master/extdev/index.html#apis-used-for-writing-ext
 
 Sphinx is based on:
 
-1.http://docutils.sourceforge.net/
-1.  http://docutils.sourceforge.net/docs/
+1. http://docutils.sourceforge.net/
+1. http://docutils.sourceforge.net/docs/
 
 ## Other Projects
 
