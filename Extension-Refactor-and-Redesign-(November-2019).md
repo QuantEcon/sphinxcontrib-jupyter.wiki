@@ -19,3 +19,15 @@ The primary use case that the `jupyter` builder should be able to support includ
 | Option        | Description   | Assigned  | Implemented |
 | ------------- | ------------- | --------- | ----------- | 
 |       |  |  | |
+
+# Design Ideas
+
+Refactoring into the different builders will alleviate the current confusion around setting options and their effect. Another option set we could consider is to use a pipeline option approach for collections of options. 
+
+Related Issues:
+
+1. https://github.com/QuantEcon/sphinxcontrib-jupyter/issues/199
+
+# Experimental Ideas for Improvements
+
+*Execution:* Investigate `transforms` as an opportunity to develop an execution engine for each code-block. It might be useful to build `DAG` representation of the various target types (i.e. jupyter and coverage notebooks) to greatly reduce the amount of computation required across the various pipelines. If this was possible we could support `code-block` execution and then target `html`, `latex` and `jupyter` natively through their respective writers with additional code to handle interfaces to executed code-blocks. 
