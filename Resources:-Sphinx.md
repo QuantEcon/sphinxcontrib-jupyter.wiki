@@ -1,4 +1,3 @@
-
 The main resource for writing sphinx extensions: 
 
 https://www.sphinx-doc.org/en/master/extdev/index.html#dev-extensions
@@ -6,3 +5,10 @@ https://www.sphinx-doc.org/en/master/extdev/index.html#dev-extensions
 The API's are also documented: 
 
 https://www.sphinx-doc.org/en/master/extdev/index.html#apis-used-for-writing-extensions
+
+
+## Other Projects
+
+### ``ipynb`` as source files to Sphinx
+
+[The nbsphinx project](http://nbsphinx.readthedocs.io/) looks like it allows for ``ipynb`` as sources to the sphinx compilation system. It may be a useful resource when figuring out best default behaviours from ``rst`` to ``ipynb`` conversions. 
