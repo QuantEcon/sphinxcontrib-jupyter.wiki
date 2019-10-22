@@ -1,9 +1,6 @@
 This is the current planned roadmap for development of `sphinxcontrib-jupyter`
 
-| Version        | Description  | 
-| -------------- |:-------------|
-| [v0.5](https://github.com/QuantEcon/sphinxcontrib-jupyter/milestone/2) | Work on support for generating PDF files through `ipynb` and `pandoc` in a general way using templates |
-| [v0.6](https://github.com/QuantEcon/sphinxcontrib-jupyter/milestone/3) | Refactor the `translator` classes from a single `translate_all` to `translate_ipynb`, `translate_html`, and `translate_pdf` to have targeted translators to ease maintenance and improve the reliability of project. General Bug fix release. |
+There is a planned refactor and redesign for November 2019. This will then be repopulated after that date. 
 
 ## Future Items
 
