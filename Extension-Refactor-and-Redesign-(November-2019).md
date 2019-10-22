@@ -11,3 +11,11 @@ This page documents some of the decisions and ideas for the upcoming refactor an
 1. I have differentiated `jupyterhtml` and `jupytersite` but this may not be the best way to go. Perhaps `jupyter` should include an option to support `html_tables` for example so a user can select which `html` elements they would accept in their document. 
 
 each `builder` will have its own entry point and will target different folders in `_build`
+
+## Jupyter Notebook Construction
+
+The primary use case that the `jupyter` builder should be able to support include constructing readeable notebooks with an emphasis on markdown inclusion. These can then be used for generating notebook sets for tutorials, lectures and courses. 
+
+| Option        | Description   | Assigned  | Implemented |
+| ------------- | ------------- | --------- | ----------- | 
+|       |  |  | |
