@@ -6,7 +6,7 @@ This page documents some of the decisions and ideas for the upcoming refactor an
 2. `jupyterhtml` -> Targets the construction of a website (html pages, download notebooks, coverage badges, html themes)
 4. `jupyterpdf` -> Targets the construction of PDF files via LaTeX
 
-each `builder` will have its own entry point and will target different folders in `_build` and each builder will have its own `translator` to keep the pathways logically separate. This refactoring will greatly reduce the number of required options in `conf.py` as each builder is a specialised compilation pipeline. 
+each `builder` will have its own entry point and will target different folders in `_build` and each builder will have its own `translator` to keep the pathways logically separate. This refactoring will greatly reduce the number of required options in `conf.py` as each builder is a specialised compilation pipeline. Emphasis will be on reducing requried configuration (for example we can enforce a theme that requires html and pdf templates to be in a specific location).
 
 *Discussion/Questions:*
 1. Should we have `jupytercoverage` or `jupytertest` for coverage execution testing to support `jupyterhtml` and/or as a standalone tool for reporting execution errors. 
@@ -16,17 +16,52 @@ each `builder` will have its own entry point and will target different folders i
 
 The primary use case that the `jupyter` builder should be able to support include constructing readeable notebooks with an emphasis on markdown inclusion. These can then be used for generating notebook sets for tutorials, lectures and courses. 
 
-| Option        | Description   | Assigned  | Implemented |
-| ------------- | ------------- | --------- | ----------- | 
-|       |  |  | |
+| Option        | Description   |
+| ------------- | ------------- |
+| jupyter_conversion_mode      | `all` or `code` |
+| jupyter_static_path | Specify static file path |
+| jupyter_language | Specify default programming language (python3) |
+| jupyter_language_synonyms | parsing blocks for python3 and ipython |
+
+or 
+
+```python
+jupyter = {
+    static_path : <path for static folder>,
+    conversion_mode : 'all',
+    language : 'python3'
+    language_synonyms: ['ipython'],
+}
+``` 
+
+*Notes:*
+1. `jupyter_static_path` won't be needed if we build a library of static assets (see discussion below) 
+1. Remove `jupyter_header_block`?
+1. Remove `jupyter_language` and infer? Perhaps combine with `jupyter_kernel = python3`
 
 ## Website Construction (`jupyterhtml`)
 
 The primary use case that the `jupyterhtml` builder should be able to support generation of websites (using Jupyter) as an intermediate format. 
 
-| Option        | Description   | Assigned  | Implemented |
-| ------------- | ------------- | --------- | ----------- | 
-|       |  |  | |
+| Option        | Description   |
+| ------------- | ------------- |
+| jupyterhtml_template      | Specify conversion template |
+| jupyterhtml_downloadnb | Generate download notebooks |
+| jupyterhtml_downloadnb_urlpath | Specify online server for internet based assets |
+
+or 
+
+```python
+jupyterhtml = {
+    theme    : 'minimal',
+    download_notebooks : True/False,
+    download_notebooks_urlpath : <html path to server assets for images>,
+}
+```
+*Notes:*
+
+1. items like `jupyter_generate_html`, `jupyter_make_site`,  will not be required when it is a specialised build pathway. 
+1. `template` paths not required if we enforce a theme structure for `jupinx` projects
 
 ## PDF Construction (`jupyterpdf`)
 
@@ -51,17 +86,23 @@ Translator Classes
   -> `JupyterNotebook`, `JupyterHTML`, `JupyterPDF`
 ```
 
-*Notebook Executor:*
+*Notebook Executor:* (Develop)
 
-We should write notebook execution as a utility that all classes can use to manage notebook execution in a consistent way. The utility will rely on `dask[distributed]`. We can then add `cached` notebook execution based on content changes. 
+We should write notebook execution as a utility that all classes can use to manage notebook execution in a consistent way. The utility will rely on `dask[distributed]`. We can then add `cached` notebook execution based on content changes. It would be nice if it can support:
 
-*Static Asset Managment:*
+1. parsing output blocks for error handling and testing at the cellblock level.
+
+*Static Asset Managment:* (Develop)
 
 Management of static assets needs to be researched to see how we can integrate more closely with Sphinx internal management of `ref` and `uri` objects in the document tree. We should make use of sphinx as much as possible for managing these link types catering to:
 
 1. flat stuctures
 1. nested folder structures
 1. ability to have local `static` folders for lecture series use case 
+
+*Pandoc:*
+
+Investigate greater use of `pandoc` directly for conversions? Is it useful to consider converting RST to MARKDOWN via pandoc as it may make IPYNB -> HTML conversion easier?
 
 # Experimental Ideas for Improvements
 
