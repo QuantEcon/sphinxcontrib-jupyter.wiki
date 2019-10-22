@@ -1,5 +1,7 @@
 This page documents some of the decisions and ideas for the upcoming refactor and redesign of the extension. The aim of this work will be to use the lessons learnt from past decisions and refactor the extension into a more logical design that will be easier to maintain in the long term. The aim of this work will be to release version `1.0`. 
 
+Current Docs: https://sphinxcontrib-jupyter.readthedocs.io/en/latest/
+
 ## Builders
 
 1. `jupyter` -> Targets readable Jupyter notebooks (with options to support more advanced features such as tables with html)
