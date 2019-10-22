@@ -10,7 +10,7 @@ each `builder` will have its own entry point and will target different folders i
 
 *Discussion/Questions:*
 1. Should we have `jupytercoverage` or `jupytertest` for coverage execution testing to support `jupyterhtml` and/or as a standalone tool for reporting execution errors. 
-1. Jupyter is used as an intermediate format only as it provides an execution layer. One idea would be to rework `code-block` execution at the `sphinx` transform layer to alleviate the need to use `Jupyter` in this way. However one benefit of using it as an intermediate layer is that we could support `Jupyter` sources easily.
+1. Jupyter is used as an intermediate format only as it provides an execution layer. One idea would be to rework `code-block` execution at the `sphinx` transform layer to alleviate the need to use `Jupyter` in this way. However one benefit of using it as an intermediate layer is that we could support `Jupyter` sources easily which is a big plus. 
 
 ## Jupyter Notebook Construction (`jupyter`)
 
@@ -139,10 +139,16 @@ Management of static assets needs to be researched to see how we can integrate m
 
 Investigate greater use of `pandoc` directly for conversions? Is it useful to consider converting RST to MARKDOWN via pandoc as it may make IPYNB -> HTML conversion easier?
 
+*Installable Themes:* (Consider)
+
+If themes and templates were installable this would save on user configuration requirements in `theme` and/or `templates`. [**Low Priority**]
+
 # Experimental Ideas for Improvements
 
 *Execution:* 
 
 Investigate `transforms` as an opportunity to develop an execution engine for each code-block. It might be useful to build `DAG` representation of the various target types (i.e. jupyter and coverage notebooks) to greatly reduce the amount of computation required across the various pipelines. If this was possible we could support `code-block` execution and then target `html`, `latex` and `jupyter` natively through their respective writers with additional code to handle interfaces to executed code-blocks. 
+
+http://docutils.sourceforge.net/docs/ref/transforms.html
 
 Review collaborative opportunities with: https://jupyter-sphinx.readthedocs.io/en/latest/, https://github.com/jupyter/jupyter-sphinx
