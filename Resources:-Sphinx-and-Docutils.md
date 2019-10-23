@@ -13,7 +13,14 @@ Sphinx is based on the Docutils Project:
 
 ## Specific Links to Components
 
+*Environment:* https://www.sphinx-doc.org/en/master/_modules/sphinx/environment.html
+
+Is responsible for links and asset tracking and could be used for improvments in static asset management.
+
 *Transforms:* http://docutils.sourceforge.net/docs/ref/transforms.html
+
+
+*Themes as an installable package:* https://www.sphinx-doc.org/en/master/theming.html#distribute-your-theme
 
 ## Other Projects
 
