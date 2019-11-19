@@ -23,6 +23,7 @@ This would likely occur in `sphinx transform` phase and connect with a Jupyter k
 ### Resources
 
 1. https://github.com/jpsenior/sphinx-execute-code
+2. https://jupyter-client.readthedocs.io/en/stable/index.html
 
 ## Notebook Construction (IPYNB)
 
