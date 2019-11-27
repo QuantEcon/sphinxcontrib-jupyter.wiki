@@ -89,9 +89,9 @@ https://github.com/sphinx-doc/sphinx/blob/8c7faed6fcbc6b7d40f497698cb80fc10aee1a
 We will have:
 
 1. `JupyterCodeTranslator` -> code-only
-   a. `JupyterTranslator` -> support for full `ipynb` representation of `rst`
-   b. `JupyterTranslatorHTML` -> `html`
-   c. `JupyterTranslatorPDF` -> `pdf`
+    - `JupyterTranslator` -> support for full `ipynb` representation of `rst`
+    - `JupyterHTMLTranslator` -> `html`
+    - `JupyterPDFTranslator` -> `pdf`
 
 ### References
 
