@@ -81,6 +81,18 @@ jupyterhtml = {
 1. items like `jupyter_generate_html`, `jupyter_make_site`,  will not be required when it is a specialised build pathway. 
 1. `template` paths not required if we enforce a theme structure for `jupinx` projects
 
+## Writers
+
+Update writers to use `sphinx.util.docutils` base class for Translators. 
+https://github.com/sphinx-doc/sphinx/blob/8c7faed6fcbc6b7d40f497698cb80fc10aee1ab3/sphinx/util/docutils.py#L429
+
+We will have:
+
+1. `JupyterCodeTranslator` -> code-only
+   a. `JupyterTranslator` -> support for full `ipynb` representation of `rst`
+   b. `JupyterTranslatorHTML` -> `html`
+   c. `JupyterTranslatorPDF` -> `pdf`
+
 ### References
 
 1. https://sphinxcontrib-jupyter.readthedocs.io/en/latest/config-extension-html.html
