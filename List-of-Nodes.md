@@ -11,7 +11,7 @@
 | decoration               |     [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#decoration)    |                                |
 | docinfo                  |  [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#docinfo)       |                                |
 | transition               |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#transition)      |                                |
-| **Bibiligrpahic Elements** |       |                                |
+| **Bibliographic Elements** |       |                                |
 | address                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#address)
 | author                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#author)   
 | authors                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#authors)
