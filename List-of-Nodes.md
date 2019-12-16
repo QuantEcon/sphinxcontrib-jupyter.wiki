@@ -109,3 +109,42 @@ Nodes from docutils (scroll down to see nodes added by sphinx and sphinxcontrib-
 | substitution-reference| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#substitution-reference)
 | superscript| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#superscript)
 | title-reference| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#title-reference)
+
+
+Doctree node classes added by Sphinx
+
+| Elements                 | Links   | Used In sphinxcontrib-jupyter  |
+|--------------------------|---------|--------------------------------|
+| **domain-specific object description nodes**
+| desc                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc)       |     
+| desc_signature                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_signature)       | 
+| desc_signature_line                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_signature_line)       | 
+| desc_addname                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_addname)       | 
+| desc_type                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_type)       | 
+| desc_returns                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_returns)       | 
+| desc_name                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_name)       | 
+| desc_parameterlist                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_parameterlist)       | 
+| desc_parameter                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_parameter)       | 
+| desc_optional                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_optional)       | 
+| desc_annotation                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_annotation)       | 
+| desc_content                         |  [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#desc_content)       | 
+| **New admonition-like constructs**
+| versionmodified | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#versionmodified)       | 
+| seealso | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#seealso) |
+| **Other paragraph-level nodes**
+| compact_paragraph | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#compact_paragraph) |
+| **New inline nodes**
+| index | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#index) |
+| pending_xref | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#pending_xref) |
+| literal_emphasis | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#literal_emphasis) |
+| abbreviation | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#abbreviation) |
+| download_reference | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#download_reference) |
+| **Special nodes**
+| only | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#only) |
+| meta | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#meta) |
+| highlightlang | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#highlightlang) |
+| glossary | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#glossary) |
+| toctree | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#toctree) |
+| start_of_file | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#start_of_file) |
+| productionlist | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#productionlist) |
+| production | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#production) |
