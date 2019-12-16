@@ -6,68 +6,68 @@ Nodes from docutils (scroll down to see nodes added by sphinx and sphinxcontrib-
 | document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      | yes - (code, html, ipynb, pdf)                               |
 | section                  |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#section), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  yes - (html, ipynb, pdf)                              |
 | topic                    |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#topic), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  yes - (html, ipynb, pdf)                           |
-| sidebar                  |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#sidebar), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  no                            |
+| sidebar                  |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#sidebar), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  no                         |
 | **Structural Subelements** |       |                                |
-| title                    |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#title), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      |                                |
-| subtitle                 |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#subtitle), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |                                |
-| decoration               |     [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#decoration), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)    |                                |
-| docinfo                  |  [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#docinfo), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)       |                                |
-| transition               |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#transition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      |                                |
+| title                    |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#title), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      | yes - (html, ipynb, pdf)                               |
+| subtitle                 |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#subtitle), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  no                              |
+| decoration               |     [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#decoration), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)    |  no                              |
+| docinfo                  |  [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#docinfo), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)       |  no                              |
+| transition               |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#transition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      |  no                              |
 | **Bibliographic Elements** |       |                                |
-| address                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#address), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| author                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#author), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)   
-| authors                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#authors), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| contact                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#contact), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| copyright                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#copyright), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| date                       | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#date), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| organization               | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#organization), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| revision                   | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#revision), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| status                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#status), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| version                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#version), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
+| address                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#address), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| author                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#author), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| authors                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#authors), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| contact                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#contact), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| copyright                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#copyright), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| date                       | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#date), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| organization               | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#organization), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| revision                   | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#revision), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| status                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#status), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| version                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#version), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
 | **Decorative Elements** |          |                                |
-| footer                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#footer), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| header                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#header), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
+| footer                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#footer), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| header                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#header), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
 | **Body Elements** |
 | **Simple Body Elements**
-| comment                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#comment), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
+| comment                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#comment), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
 | doctest_block              | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#doctest-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| image                      | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#image), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| literal_block              | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#literal-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| math_block                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#math-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| paragraph                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#paragraph), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
+| image                      | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#image), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
+| literal_block              | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#literal-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
+| math_block                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#math-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
+| paragraph                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#paragraph), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
 | pending                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#pending), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| raw                        | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#raw), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| rubric                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#rubric), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| substitution_definition    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#substitution-definition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| target                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#target), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
+| raw                        | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#raw), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
+| rubric                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#rubric), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
+| substitution_definition    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#substitution-definition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| target                     | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#target), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
 | **Simple Body Subelements**
-| attribution                | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#attribution), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| caption                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#caption), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| classifier                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#classifier), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| colspec                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#colspec), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| field_name                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#field-name), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| label                      | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#label), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| line                       | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#line), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| option_argument            | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#option-argument), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| option_string              | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#option-string), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| term                       | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#term), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
+| attribution                | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#attribution), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
+| caption                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#caption), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf)
+| classifier                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#classifier), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| colspec                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#colspec), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| field_name                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#field-name), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| label                      | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#label), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| line                       | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#line), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| option_argument            | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#option-argument), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| option_string              | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#option-string), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| term                       | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#term), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
 | **Compound Body Elements**
-| admonition                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#admonition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| attention                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#attention), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| block_quote                | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#block-quote), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| bullet_list                | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#bullet-list), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| caution                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#caution), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| citation                   | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#citation), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| compound                   | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#compound), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| container| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#container), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| danger | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#danger), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| definition_list | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#definition-list), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| enumerated_list| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#enumerated-list), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| error| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#error), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| field_list| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#field-list), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| figure| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#figure), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| footnote| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#footnote), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
-| hint| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#hint), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
+| admonition                 | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#admonition), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| attention                  | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#attention), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| block_quote                | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#block-quote), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| bullet_list                | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#bullet-list), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| caution                    | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#caution), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| citation                   | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#citation), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| compound                   | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#compound), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| container| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#container), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| danger | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#danger), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| definition_list | [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#definition-list), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| enumerated_list| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#enumerated-list), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| error| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#error), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | no
+| field_list| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#field-list), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| figure| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#figure), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| footnote| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#footnote), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | yes - (html, ipynb, pdf) (same)
+| hint| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#hint), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py) | 
 | important| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#important), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
 | line_block| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#line-block), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
 | note| [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#note), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)
