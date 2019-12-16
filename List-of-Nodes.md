@@ -1,9 +1,11 @@
+Nodes from docutils
+
 | Elements                 | Links   | Used In sphinxcontrib-jupyter  |
 |--------------------------|---------|--------------------------------|
 | **Structural Elements**  
 | document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document)      | yes - (code, html, ipynb, pdf)                               |
 | section                  |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#section)     |  yes - (html, ipynb, pdf)                              |
-| topic                    |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#topic)     |                                |
+| topic                    |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#topic)     |  yes - (html, ipynb, pdf)                           |
 | sidebar                  |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#sidebar)     |                                |
 | **Structural Subelements** |       |                                |
 | title                    |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#title)      |                                |
