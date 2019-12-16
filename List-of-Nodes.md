@@ -1,4 +1,4 @@
-Nodes from docutils
+Nodes from docutils (scroll down to see nodes added by sphinx and sphinxcontrib-jupyter)
 
 | Elements                 | Links   | Used In sphinxcontrib-jupyter  |
 |--------------------------|---------|--------------------------------|
