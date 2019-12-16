@@ -3,7 +3,7 @@ Nodes from docutils (scroll down to see nodes added by sphinx and sphinxcontrib-
 | Elements                 | Links   | Used In sphinxcontrib-jupyter  |
 |--------------------------|---------|--------------------------------|
 | **Structural Elements**  
-| document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      | yes - (base, code) (same) (html, ipynb) (same) (pdf)                               |
+| document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)      | yes - (base, code) - same (html, ipynb) - same (pdf)                               |
 | section                  |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#section), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  yes - (html, ipynb, pdf)                              |
 | topic                    |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#topic), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  yes - (html, ipynb, pdf)                           |
 | sidebar                  |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#sidebar), [source](https://github.com/QuantEcon/docutils-mirror/blob/master/docutils/nodes.py)     |  no                         |
