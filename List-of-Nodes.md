@@ -1,7 +1,7 @@
 | Elements                 | Links   | Used In sphinxcontrib-jupyter  |
 |--------------------------|---------|--------------------------------|
 | **Structural Elements**  
-| document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document)      |                                |
+| document                 |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#document)      | yes - (code, html, ipynb, pdf)                               |
 | section                  |   [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#section)     |                                |
 | topic                    |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#topic)     |                                |
 | sidebar                  |    [doc](http://docutils.sourceforge.net/docs/ref/doctree.html#sidebar)     |                                |
