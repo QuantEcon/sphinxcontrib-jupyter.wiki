@@ -148,3 +148,10 @@ Doctree node classes added by Sphinx
 | start_of_file | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#start_of_file) | no
 | productionlist | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#productionlist) | no
 | production | [doc](https://www.sphinx-doc.org/en/master/extdev/nodes.html), [source](https://www.sphinx-doc.org/en/master/_modules/sphinx/addnodes.html#production) | no
+
+Doctree node classes added by sphinxcontrib-jupyter
+
+| Elements                 | Links 
+|--------------------------|---------|
+| exercise                 | [doc](https://sphinxcontrib-jupyter.readthedocs.io/en/latest/directives.html), [source](https://github.com/QuantEcon/sphinxcontrib-jupyter/blob/master/sphinxcontrib/jupyter/directive/exercise.py)
+| exerciselist             | [doc](https://sphinxcontrib-jupyter.readthedocs.io/en/latest/directives.html), [source](https://github.com/QuantEcon/sphinxcontrib-jupyter/blob/master/sphinxcontrib/jupyter/directive/exercise.py) 
