@@ -1,3 +1,18 @@
+# January 2020
+
+An update to thinking on the refactor and redesign to document some decisions made.
+
+`JupyterCodeTranslator` (Currently called `JupyterBaseTranslator`) will be setup as a functional Translator to provide a notebook that contains code blocks. This will allow the base class to be testable and should help to define what should be in the parent and children translators. The Code Translator acts as a parent class to `IPYNB`, `PDF`, and `HTML` so includes:
+
+1. handling of code blocks (literal blocks) for all translators
+1. initialises state variables and objects across all translators
+
+It provides both common code across the translator family and functions as a code-block translator. This means there could be metadata and other state variables implemented in the `JupyterCodeTranslators` if they are used commonly across all three downstream classes to reduce duplication. 
+
+We have also implemented a `codetree` to provide caching for code execution prior to the translation stage.
+
+# November 2019
+
 This page documents some of the decisions and ideas for the upcoming refactor and redesign of the extension. The aim of this work will be to use the lessons learnt from past decisions and refactor the extension into a more logical design that will be easier to maintain in the long term. The aim of this work will be to release version `1.0`. 
 
 Current Docs: https://sphinxcontrib-jupyter.readthedocs.io/en/latest/
