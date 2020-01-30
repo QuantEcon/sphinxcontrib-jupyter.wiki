@@ -2,14 +2,13 @@
 
 An update to thinking on the refactor and redesign to document some decisions made.
 
-`JupyterCodeTranslator` (Currently called `JupyterBaseTranslator`) will be setup as a functional Translator to provide a notebook that contains code blocks. This will allow the base class to be testable and should help to define what should be in the parent and children translators. The Code Translator acts as a parent class to `IPYNB`, `PDF`, and `HTML` so includes:
+We have two streams of Translators:
+1. Code Block (Sparse Translators)  -> we are providing a `SphinxSparseTranslator`
+2. Notebook (SphinxTranslators)
 
-1. handling of code blocks (literal blocks) for all translators
-1. initialises state variables and objects across all translators
+`JupyterIPYNBTranslator` will be setup as the base Translator to provide a notebook that contains markdown and code-block elemeents.  This translator acts as a parent class to `PDF`, and `HTML` which override the methods required to produce notebooks suitable for website and pdf construction.
 
-It provides both common code across the translator family and functions as a code-block translator. This means there could be metadata and other state variables implemented in the `JupyterCodeTranslators` if they are used commonly across all three downstream classes to reduce duplication. 
-
-We have also implemented a `codetree` to provide caching for code execution prior to the translation stage.
+Code Execution is taken care of by a new `execute` builder. We have implemented a `codetree` to provide caching for code execution prior to the translation stage. All translators are able to get output attached to the notebook objects from the `execute` builder.
 
 # November 2019
 
